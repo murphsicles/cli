@@ -1,6 +1,6 @@
 // Auto-converted from /tmp/overlay-broadcast/crates/cli/src/reproduce.rs
 
-use error::CliError;
+use crate::error::CliError;
 use bsv::{ bytes_to_hex, double_sha256, hash160, merkle_root, sha256 };
 pub type Vector = (String, String);
 
